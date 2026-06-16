@@ -1,0 +1,25 @@
+.container-1 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  row-gap: 20px;
+  column-gap: 30px;
+  margin: 30px 50px;
+}
+
+.movie-title, .movie-year {
+  font-family: arial;
+  font-size: 16px;
+}
+
+span {
+  font-size: 14px;
+  color: rgb(42, 41, 41)
+}
+
+.movies-loading {
+  font-size: 24px;
+  font-family: arial;
+  text-align: center;
+  margin-top: 100px;
+  color: gray;
+}

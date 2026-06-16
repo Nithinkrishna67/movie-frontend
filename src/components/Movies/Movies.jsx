@@ -1,12 +1,12 @@
 import "./Movies.css"
 
-export function Movies({ movies, isLoading, showMovies}) {
+export function Movies({ movies, isLoading, showMovies, aiLoading}) {
   
   
   return (
     <>
-      {isLoading ? (
-        <p className="movies-loading">"Movies Loading..."</p>
+      {isLoading || aiLoading ? (
+        <p className="movies-loading">{aiLoading ? "AI is thinking..." : "Movies Loading..."}</p>
       ) : (
         <div className="container-1">
           <>

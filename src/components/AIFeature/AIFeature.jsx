@@ -35,7 +35,7 @@ export function AIFeature({setMovies, mood, setMood, setAiLoading}) {
 
 
   return (
-    <div>
+    <div className="ai-feature">
       <div className="ai-search-position">
       <input
         onChange={(event) => {
@@ -55,6 +55,7 @@ export function AIFeature({setMovies, mood, setMood, setAiLoading}) {
       />
       </div>
       <button
+        className="ai-search-button"
         onClick={async () => {
           await getAIRecommendations();
           await setMood("");
